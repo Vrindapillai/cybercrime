@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Crime Report</title>
+    <link rel="stylesheet" href="cyber.css">
+</head>
+<body>
+    <div class="report-container">
+        <h2>Cyber Crime Reporting Form</h2>
+        <form id="reportForm">
+
+            <div class="form-group">
+                <label for="incidentType">Incident Type</label>
+                <select id="incidentType" name="incidentType" required>
+                    <option value="">-- Select an incident type --</option>
+                    <option value="Phishing">Phishing / Scam</option>
+                    <option value="Hacking">Hacking / Unauthorized Access</option>
+                    <option value="OnlineFraud">Online Fraud</option>
+                    <option value="Cyberbullying">Cyberbullying / Harassment</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Description of Incident</label>
+                <textarea id="description" name="description" rows="6" placeholder="Describe the incident in detail..." required></textarea>
+            </div>
+
+            <div class="form-group-inline">
+                <div class="form-group">
+                    <label for="incidentTime">Time of Incident</label>
+                    <input type="datetime-local" id="incidentTime" name="incidentTime" required>
+                </div>
+                <div class="form-group">
+                    <label for="incidentLocation">Location (if applicable)</label>
+                    <input type="text" id="incidentLocation" name="incidentLocation" placeholder="e.g., city, website, or social media platform">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="evidence">Upload Evidence (screenshots, PDFs, images)</label>
+                <input type="file" id="evidence" name="evidence" multiple accept=".jpg,.jpeg,.png,.gif,.pdf">
+            </div>
+
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="anonymous" name="anonymous">
+                <label for="anonymous">Report Anonymously</label>
+            </div>
+
+            <button type="submit">Submit Report</button>
+        </form>
+    </div>
+    <script src="cyber.js"></script>
+</body>
+</html>
